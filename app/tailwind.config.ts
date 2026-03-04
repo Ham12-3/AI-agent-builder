@@ -11,8 +11,7 @@ const config: Config = {
     extend: {
       colors: {
         primary: {
-          DEFAULT: "#2b8cee",
-          dark: "#1a6bbd",
+          DEFAULT: "#137fec",
           foreground: "#ffffff",
         },
         background: "hsl(var(--background))",
@@ -45,15 +44,16 @@ const config: Config = {
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
         "background-light": "#f6f7f8",
-        "neutral-custom": "#617589",
+        "background-dark": "#101922",
       },
       fontFamily: {
-        display: ["Manrope", "Noto Sans", "sans-serif"],
+        display: ["Inter", "sans-serif"],
       },
       borderRadius: {
-        lg: "var(--radius)",
-        md: "calc(var(--radius) - 2px)",
-        sm: "calc(var(--radius) - 4px)",
+        DEFAULT: "0.5rem",
+        lg: "1rem",
+        xl: "1.5rem",
+        full: "9999px",
       },
     },
   },

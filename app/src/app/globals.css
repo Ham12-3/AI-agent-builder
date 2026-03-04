@@ -27,19 +27,10 @@
   }
 }
 
-/* Dotted grid background for canvas */
-.bg-grid-dots {
-  background-image: radial-gradient(#d1d5db 1px, transparent 1px);
+/* Dot grid for workflow canvas */
+.dot-grid {
+  background-image: radial-gradient(circle, #cbd5e1 1px, transparent 1px);
   background-size: 20px 20px;
-}
-
-/* Hide scrollbar for clean UI */
-.no-scrollbar::-webkit-scrollbar {
-  display: none;
-}
-.no-scrollbar {
-  -ms-overflow-style: none;
-  scrollbar-width: none;
 }
 
 /* React Flow custom styles */
@@ -52,25 +43,39 @@
 }
 
 .react-flow__edge-path {
-  stroke: #cbd5e1;
+  stroke: #137fec;
   stroke-width: 2;
+  stroke-dasharray: 6 4;
 }
 
 .react-flow__handle {
-  width: 12px;
-  height: 12px;
+  width: 16px;
+  height: 16px;
   border: 2px solid #cbd5e1;
   background: white;
 }
 
+.react-flow__handle:hover {
+  border-color: #137fec;
+}
+
 .react-flow__handle-right {
-  right: -6px;
+  right: -8px;
 }
 
 .react-flow__handle-left {
-  left: -6px;
+  left: -8px;
 }
 
 .react-flow__background {
   background-color: #f6f7f8;
+}
+
+/* Hide scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
